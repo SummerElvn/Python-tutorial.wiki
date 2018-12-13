@@ -14,19 +14,21 @@ https://pymotw.com/3/
 ***
 **Web frameworks **: Flask
 
-pip install flask
+* pip install flask
 `from flask import Flask`
 `app = Flask(__name__)`
 `@app.route('/')`
 `def hello():`
     `return 'Hello, World!'`
-save above as hello.py
+* save above as hello.py
 
 `> set FLASK_APP=hello.py`
 `> set FLASK_ENV=development`
 `> flask run`
 
-`#Dynamic `
+#Dynamic route
+***
+
 `@app.route('/env1')`
 `def env():`
     `strng="<html>"`
@@ -40,8 +42,9 @@ save above as hello.py
     `strng+="</html>"`        
     `return strng`
 
+#interactive route
+***
 
-`#interactive route`
 `@app.route('/wisher/<a>/<b>')`
 `def wisher(a,b):`
     `return "<head><h1 align='center'> Sum of {} + {} = {}</h1></head>".format(a,b,str(int(a)+int(b)))`
