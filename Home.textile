@@ -26,8 +26,7 @@ https://pymotw.com/3/
 `> set FLASK_ENV=development`
 `> flask run`
 
-#Dynamic route
-***
+bq. #Dynamic route
 
 `@app.route('/env1')`
 `def env():`
@@ -42,8 +41,7 @@ https://pymotw.com/3/
     `strng+="</html>"`        
     `return strng`
 
-#interactive route
-***
+bq. #interactive route
 
 `@app.route('/wisher/<a>/<b>')`
 `def wisher(a,b):`
