@@ -25,7 +25,7 @@ Web framework -  Flask
 `> set FLASK_ENV=development`
 `> flask run`
 
- #Dynamic route
+* Dynamic route
 
 `@app.route('/env1')`
 `def env():`
@@ -40,7 +40,7 @@ Web framework -  Flask
     `strng+="</html>"`        
     `return strng`
 
-#interactive route
+* interactive route
 
 `@app.route('/wisher/<a>/<b>')`
 `def wisher(a,b):`
