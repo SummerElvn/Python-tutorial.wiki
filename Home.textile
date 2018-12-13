@@ -11,8 +11,7 @@ http://garuda.pythonanywhere.com
 
 https://pymotw.com/3/
 
-***
-**Web frameworks **: Flask
+Web framework -  Flask
 
 * pip install flask
 `from flask import Flask`
@@ -26,7 +25,7 @@ https://pymotw.com/3/
 `> set FLASK_ENV=development`
 `> flask run`
 
-bq. #Dynamic route
+ #Dynamic route
 
 `@app.route('/env1')`
 `def env():`
@@ -41,7 +40,7 @@ bq. #Dynamic route
     `strng+="</html>"`        
     `return strng`
 
-bq. #interactive route
+#interactive route
 
 `@app.route('/wisher/<a>/<b>')`
 `def wisher(a,b):`
