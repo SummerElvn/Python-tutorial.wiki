@@ -11,22 +11,15 @@ http://garuda.pythonanywhere.com
 
 https://pymotw.com/3/
 
-
-**Web frameworks **: Flask
 ***
-
+**Web frameworks **: Flask
 
 pip install flask
-
------------------------------
 `from flask import Flask`
-
 `app = Flask(__name__)`
-
 `@app.route('/')`
 `def hello():`
     `return 'Hello, World!'`
-----------------------------
 save above as hello.py
 
 `> set FLASK_APP=hello.py`
@@ -44,8 +37,7 @@ save above as hello.py
         `strng+="<tr><td>{}</td><td>{}</td></tr>".format(x,y)`
     `strng+="</table>"`
     `strng+="</body>"`
-    `strng+="</html>"`
-        
+    `strng+="</html>"`        
     `return strng`
 
 
